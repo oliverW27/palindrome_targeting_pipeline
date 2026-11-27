@@ -1,0 +1,30 @@
+# groupings/IS3_IS30_groupings.txt
+#
+# Combined Group-A list for the IS3_IS30 pseudo-family (union of
+# IS3_groupings.txt and IS30_groupings.txt), used by the combined
+# sequence/structural dendrogram runs. One Group-A element id per line (bare
+# id, matched case-insensitively against alignment IDs after stripping
+# "_transposase"/"_tpase"). Every other element is assigned to Group B.
+# Lines starting with "#" are ignored.
+
+# From IS3_groupings.txt
+is1397
+is150
+is911
+isbsu1
+isbth10
+isbth8
+isenfa3
+iskpn1
+islmo1
+ispen2
+isspn11
+isstma2
+isehe3
+issau4
+
+# From IS30_groupings.txt
+iserh2
+iserh4
+is30
+is18

@@ -1,0 +1,149 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Desktop (AVX2, FMA3, 6 GB RAM)
+Command: /home/oliver/anaconda3/envs/iqtree/bin/iqtree3 -s inputs/alignments/selected_IS3_tpases_aligned.fasta -st AA -m MFP -B 1000 -seed 12345 -T 1 --prefix /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml -redo -quiet
+Seed:    12345 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Thu Nov 26 11:58:15 2026
+Kernel:  AVX+FMA - 1 threads (8 CPU cores detected)
+
+HINT: Use -nt option to specify number of threads because your CPU has 8 cores!
+HINT: -nt AUTO will automatically determine the best number of threads to use.
+
+Reading alignment file inputs/alignments/selected_IS3_tpases_aligned.fasta ... Fasta format detected
+Reading fasta file: done in 0.000160933 secs using 39.15% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.000504971 secs using 39.8% CPU
+Alignment has 14 sequences with 500 columns, 493 distinct patterns
+359 parsimony-informative, 103 singleton sites, 38 constant sites
+                     Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 1.40667e-05 secs using 92.42% CPU
+   1  IS1351_transposase    26.00%    passed     16.44%
+   2  IS1397_transposase    10.20%    passed     61.32%
+   3  IS2_transposase       18.20%    failed      1.05%
+   4  IS3F_transposase      21.80%    failed      0.67%
+   5  ISBsu1_transposase    23.40%    failed      4.82%
+   6  ISBth8_transposase    22.80%    passed     73.58%
+   7  ISBth10_transposase   10.40%    passed     63.71%
+   8  ISEnfa3_transposase   10.80%    failed      0.00%
+   9  ISKpn1_transposase     9.20%    passed     41.74%
+  10  ISLmo1_transposase    24.20%    failed      0.87%
+  11  ISSen4_transposase    25.40%    failed      1.36%
+  12  ISSpn11_transposase   10.20%    passed     45.53%
+  13  ISSau4_transposase    24.20%    failed      0.30%
+  14  IS407_transposase     25.40%    failed      0.00%
+****  TOTAL                 18.73%  8 sequences failed composition chi2 test (p-value<5%; df=19)
+Checking for duplicate sequences: done in 4.60148e-05 secs using 99.97% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.001 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -12028.786
+Optimal log-likelihood: -12028.748
+Proportion of invariable sites: 0.013
+Gamma shape alpha: 1.990
+Parameters optimization took 1 rounds (0.049 sec)
+Time for fast ML tree search: 0.391 seconds
+
+NOTE: ModelFinder requires 13 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 500 epsilon: 0.100) ...
+Akaike Information Criterion:           Q.PFAM+F+I+G4
+Corrected Akaike Information Criterion: Q.PFAM+F+I+G4
+Bayesian Information Criterion:         LG+G4
+Best-fit model: LG+G4 chosen according to BIC
+
+All model information printed to /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.model.gz
+CPU time for ModelFinder: 21.812 seconds (0h:0m:21s)
+Wall-clock time for ModelFinder: 21.847 seconds (0h:0m:21s)
+Generating 1000 samples for ultrafast bootstrap (seed: 12345)...
+
+NOTE: 6 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -12033.968
+2. Current log-likelihood: -12031.203
+3. Current log-likelihood: -12030.942
+Optimal log-likelihood: -12030.921
+Gamma shape alpha: 1.791
+Parameters optimization took 3 rounds (0.173 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.0202241 secs using 99.95% CPU
+Computing ML distances took 0.020325 sec (of wall-clock time) 0.020318 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 6.69956e-05 secs using 98.51% CPU
+Constructing RapidNJ tree: done in 7.10487e-05 secs using 98.52% CPU
+Computing RapidNJ tree took 0.000202 sec (of wall-clock time) 0.000200 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -12037.240
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.118 second
+Computing log-likelihood of 96 initial trees ... 1.322 seconds
+Current best score: -12030.921
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -12030.919
+Iteration 10 / LogL: -12030.942 / Time: 0h:0m:25s
+Iteration 20 / LogL: -12031.031 / Time: 0h:0m:26s
+Finish initializing candidate tree set (2)
+Current best tree score: -12030.919 / CPU time: 4.535
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -12031.388 / Time: 0h:0m:28s (0h:0m:16s left)
+Iteration 40 / LogL: -12031.053 / Time: 0h:0m:30s (0h:0m:13s left)
+Iteration 50 / LogL: -12031.453 / Time: 0h:0m:33s (0h:0m:11s left)
+Log-likelihood cutoff on original alignment: -12068.437
+Iteration 60 / LogL: -12030.980 / Time: 0h:0m:35s (0h:0m:9s left)
+Iteration 70 / LogL: -12030.943 / Time: 0h:0m:37s (0h:0m:7s left)
+Iteration 80 / LogL: -12031.285 / Time: 0h:0m:40s (0h:0m:4s left)
+Iteration 90 / LogL: -12034.688 / Time: 0h:0m:42s (0h:0m:2s left)
+Iteration 100 / LogL: -12030.924 / Time: 0h:0m:45s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -12068.075
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 1.000
+TREE SEARCH COMPLETED AFTER 102 ITERATIONS / Time: 0h:0m:45s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -12030.919
+Optimal log-likelihood: -12030.919
+Gamma shape alpha: 1.797
+Parameters optimization took 1 rounds (0.037 sec)
+BEST SCORE FOUND : -12030.919
+Creating bootstrap support values...
+Split supports printed to NEXUS file /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.splits.nex
+Total tree length: 13.804
+
+Total number of iterations: 102
+CPU time used for tree search: 23.531 sec (0h:0m:23s)
+Wall-clock time used for tree search: 23.477 sec (0h:0m:23s)
+Total CPU time used: 45.750 sec (0h:0m:45s)
+Total wall-clock time used: 45.667 sec (0h:0m:45s)
+
+Computing bootstrap consensus tree...
+Reading input file /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.splits.nex...
+14 taxa and 59 splits.
+Consensus tree written to /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.contree
+Reading input trees file /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.contree
+Log-likelihood of consensus tree: -12030.919
+
+Analysis results written to: 
+  IQ-TREE report:                /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.iqtree
+  Maximum-likelihood tree:       /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.treefile
+  Likelihood distances:          /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.splits.nex
+  Consensus tree:                /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.contree
+  Screen log file:               /home/oliver/Desktop/MPHIL/palindrome_disorder_pipeline/outputs/iqtree/IS3/IS3_ml.log
+
+Date and Time: Thu Nov 26 11:59:01 2026

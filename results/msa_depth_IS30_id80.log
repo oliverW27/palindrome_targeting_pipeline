@@ -1,0 +1,32 @@
+  [    0.1s] 6 elements to process: ['isas2', 'is30', 'is1630', 'iserh2', 'isspn8', 'issag3']
+  [    0.1s] [1/6] isas2: starting
+  [   48.9s]   isas2: qlen=315  depth=17073  neff=9023.2  neff/sqrtL=508.40  (49s)
+  [   48.9s] [2/6] is30: starting
+  [  115.4s]   is30: qlen=383  depth=17941  neff=6433.2  neff/sqrtL=328.72  (67s)
+  [  115.4s] [3/6] is1630: starting
+  [  159.0s]   is1630: qlen=366  depth=16161  neff=6713.4  neff/sqrtL=350.92  (44s)
+  [  159.0s] [4/6] iserh2: starting
+  [  199.8s]   iserh2: qlen=312  depth=15993  neff=5318.8  neff/sqrtL=301.12  (41s)
+  [  199.8s] [5/6] isspn8: starting
+  [  234.9s]   isspn8: qlen=317  depth=15973  neff=7266.5  neff/sqrtL=408.13  (35s)
+  [  234.9s] [6/6] issag3: starting
+  [  282.6s]   issag3: qlen=340  depth=16676  neff=5631.4  neff/sqrtL=305.40  (48s)
+  [  282.6s] results written to results/msa_depth_IS30_id80.tsv
+
+  Element                Grp   Len   Depth      Neff Neff/sqrtL   Neff/L
+  ----------------------------------------------------------------------
+  is1630                   A   366   16161    6713.4     350.92   18.343
+  is30                     A   383   17941    6433.2     328.72   16.797
+  iserh2                   A   312   15993    5318.8     301.12   17.048
+  isas2                    B   315   17073    9023.2     508.40   28.645
+  isspn8                   B   317   15973    7266.5     408.13   22.923
+  issag3                   B   340   16676    5631.4     305.40   16.563
+
+  Group A (n=3) vs Group B (n=3)
+  Metric             A mean     B mean        U p
+  ------------------------------------------------
+  neff             6155.160   7307.013     0.4000
+  neff_sqrt_len     326.919    407.310     0.4000
+  neff_per_len       17.396     22.710     0.7000
+  depth           16698.333  16574.000     1.0000
+  [  282.7s] done

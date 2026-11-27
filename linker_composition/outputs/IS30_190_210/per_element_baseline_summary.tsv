@@ -1,0 +1,7 @@
+class	test_direction	grouped_mean_delta	grouped_wilcoxon_p	non_grouped_mean_delta	non_grouped_wilcoxon_p	delta_grouped_vs_non_mwu_p
+charged (DEKR)	greater	14.8	0.1250	8.8	0.1250	0.0500
+basic (KR)	greater	21.3	0.1250	17.3	0.1250	0.1000
+acidic (DE)	greater	-6.5	1.0000	-8.5	1.0000	0.5000
+polar uncharged (STNQ)	greater	-7.9	1.0000	-5.4	0.8750	0.6500
+polar+charged (STNQDEKRH)	greater	10.6	0.1250	3.3	0.3750	0.2000
+hydrophobic (AILMFVW)	less	-10.3	0.1250	-8.6	0.2500	0.5000

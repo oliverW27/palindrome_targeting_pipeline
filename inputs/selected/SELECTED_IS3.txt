@@ -1,0 +1,15 @@
+# Sequences in selected_IS3_tpases_aligned.fasta
+IS1351_transposase
+IS1397_transposase
+IS2_transposase
+IS3F_transposase
+ISBsu1_transposase
+ISBth8_transposase
+ISBth10_transposase
+ISEnfa3_transposase
+ISKpn1_transposase
+ISLmo1_transposase
+ISSen4_transposase
+ISSpn11_transposase
+ISSau4_transposase
+IS407_transposase

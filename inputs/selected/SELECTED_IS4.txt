@@ -1,0 +1,16 @@
+# Sequences in selected_IS4_tpases_aligned.fasta
+IS4_transposase
+IS10R_transposase
+IS231A_transposase
+ISAba33_transposase
+ISAeme3_transposase
+ISAeme15_transposase
+ISAeme22_transposase
+ISAs30_transposase
+ISBthe1_transposase
+ISCro3_transposase
+ISEc13_transposase
+ISPa1635_transposase
+ISVa18_transposase
+ISVvu3_transposase
+ISSod7_transposase

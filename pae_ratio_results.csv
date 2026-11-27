@@ -1,0 +1,3 @@
+element,group,n_domains,coverage,mean_intra_pae,per_domain_intra,mean_inter_pae,ratio,max_pair_ratio,long_range_pae,choppings,afrag_csv
+IS1397,A,4,0.97,5.74,"8.0, 5.2, 5.6, 4.1",20.3,3.539,4.75,19.11,1-122; 123-204; 205-270; 284-449,IS1397_afragmenter.csv
+IS3F,B,4,1.0,5.29,"8.4, 4.5, 5.1, 3.1",17.27,3.267,4.731,14.42,1-63; 64-142; 143-214; 215-391,IS3F_afragmenter.csv
