@@ -1,2 +1,0 @@
-grouped	IS1397,ISBsu1,ISBth8,ISBth10,ISEnfa3,ISKpn1,ISLmo1,ISSpn11,ISSau4
-non_grouped	IS1351,IS2,IS3F,ISSen4,IS407

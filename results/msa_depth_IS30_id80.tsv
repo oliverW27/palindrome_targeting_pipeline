@@ -1,7 +1,0 @@
-element	group	qlen	depth	neff	neff_sqrt_len	neff_per_len	threshold	msa
-isas2	B	315	17073	9023.16	508.39747100641074	28.64495238095238	0.8	/home/oliver/Downloads/fold_isas2_tpase_monomer/msas/fold_isas2_tpase_monomer_unpaired_msa_chains_a.a3m
-is30	A	383	17941	6433.23	328.7226970778736	16.796945169712792	0.8	/home/oliver/Downloads/fold_is30_tpase_monomer/msas/fold_is30_tpase_monomer_unpaired_msa_chains_a.a3m
-is1630	A	366	16161	6713.42	350.9160848750648	18.342677595628416	0.8	/home/oliver/Downloads/fold_is1630_tpase_monomer/msas/fold_is1630_transposase_monomer_unpaired_msa_chains_a.a3m
-iserh2	A	312	15993	5318.83	301.11945287596495	17.04753205128205	0.8	/home/oliver/Downloads/fold_iserh2_tpase_monomer/msas/fold_iserh2_tpase_monomer_unpaired_msa_chains_a.a3m
-isspn8	B	317	15973	7266.52	408.128423958565	22.922776025236594	0.8	/home/oliver/Downloads/fold_isspn8_tpase_monomer/msas/fold_isspn8_tpase_monomer_unpaired_msa_chains_a.a3m
-issag3	B	340	16676	5631.36	305.4033757354169	16.562823529411762	0.8	/home/oliver/Downloads/fold_issag3_tpase_monomer/msas/fold_issag3_tpase_monomer_unpaired_msa_chains_a.a3m

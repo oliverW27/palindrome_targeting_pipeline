@@ -1,7 +1,0 @@
-element	grouped	window_len	full_len	charged_window_pct	charged_own_full_pct	charged_delta	charged_fisher_p_1sided	basic_window_pct	basic_own_full_pct	basic_delta	basic_fisher_p_1sided	acidic_window_pct	acidic_own_full_pct	acidic_delta	acidic_fisher_p_1sided	polar_uncharged_window_pct	polar_uncharged_own_full_pct	polar_uncharged_delta	polar_uncharged_fisher_p_1sided	polar_charged_window_pct	polar_charged_own_full_pct	polar_charged_delta	polar_charged_fisher_p_1sided	hydrophobic_window_pct	hydrophobic_own_full_pct	hydrophobic_delta	hydrophobic_fisher_p_1sided
-ISAs2	False	25	315	36.0	26.7	9.3	0.1915	32.0	15.2	16.8	0.0225	4.0	11.4	-7.4	0.9577	16.0	19.4	-3.4	0.7524	60.0	49.5	10.5	0.1887	20.0	35.9	-15.9	0.0620
-IS30	True	26	383	34.6	29.0	5.6	0.3252	30.8	19.6	11.2	0.1118	3.8	9.4	-5.6	0.9300	23.1	23.2	-0.2	0.5886	69.2	55.6	13.6	0.1059	15.4	31.6	-16.2	0.0468
-IS1630	True	26	366	42.3	27.9	14.4	0.0733	38.5	18.9	19.6	0.0124	3.8	9.0	-5.2	0.9219	7.7	21.9	-14.2	0.9887	50.0	51.1	-1.1	0.6253	30.8	35.5	-4.7	0.3839
-ISErh2	True	29	312	44.8	30.8	14.1	0.0681	37.9	20.2	17.7	0.0161	6.9	10.6	-3.7	0.8404	13.8	19.6	-5.8	0.8589	62.1	53.2	8.9	0.2098	27.6	31.1	-3.5	0.4224
-ISSpn8	False	23	317	34.8	28.7	6.1	0.3255	30.4	18.9	11.5	0.1202	4.3	9.8	-5.4	0.9144	13.0	21.1	-8.1	0.9011	47.8	53.9	-6.1	0.7964	26.1	30.9	-4.8	0.3971
-ISSag3	False	22	340	36.4	27.4	9.0	0.2273	36.4	17.6	18.7	0.0245	0.0	9.7	-9.7	1.0000	9.1	24.1	-15.0	0.9842	45.5	54.1	-8.7	0.8563	36.4	31.5	4.9	0.7761

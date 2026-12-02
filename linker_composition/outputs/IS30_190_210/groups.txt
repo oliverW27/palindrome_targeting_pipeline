@@ -1,2 +1,0 @@
-grouped	IS30,IS1630,ISErh2
-non_grouped	ISAs2,ISSpn8,ISSag3

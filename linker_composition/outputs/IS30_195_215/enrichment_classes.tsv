@@ -1,7 +1,0 @@
-class	test_direction	grouped_pct	non_grouped_pct	diff	mwu_p_1sided	fisher_p_1sided
-charged (DEKR)	grouped greater	41.4	38.7	2.7	0.3500	0.4299
-basic (KR)	grouped greater	35.6	37.1	-1.6	0.6500	0.6203
-acidic (DE)	grouped greater	5.8	1.6	4.3	0.0786	0.2369
-polar uncharged (STNQ)	grouped greater	14.9	15.5	-0.7	0.5876	0.6503
-polar+charged (STNQDEKRH)	grouped greater	60.8	55.8	4.9	0.4124	0.3492
-hydrophobic (AILMFVW)	grouped less	25.2	25.1	0.1	0.5876	0.6214

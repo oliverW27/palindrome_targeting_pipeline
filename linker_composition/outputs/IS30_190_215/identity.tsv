@@ -1,7 +1,0 @@
-element	length	best_match	identical	aligned	pct_identity	pct_identity_vs_ref
-ISAs2	25	IS30	7	22	31.8	31.8
-IS30	26	ISAs2	7	22	31.8	-
-IS1630	26	ISAs2	5	18	27.8	9.1
-ISErh2	29	IS1630	6	25	24.0	18.2
-ISSpn8	23	ISSag3	8	21	38.1	25.0
-ISSag3	22	ISSpn8	8	21	38.1	15.0
