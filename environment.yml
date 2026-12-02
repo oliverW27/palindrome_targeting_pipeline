@@ -1,0 +1,18 @@
+name: palindrome_disorder
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - mafft=7.505
+  - iqtree=3.1.4
+  - pip
+  - pip:
+      - biopython==1.88
+      - numpy==2.5.4
+      - scipy==1.18.1
+      - statsmodels==0.15.0
+      - matplotlib==3.11.2
+      - neffy==0.1.2
+      - afragmenter==0.0.6
+      - python-igraph==0.11.9

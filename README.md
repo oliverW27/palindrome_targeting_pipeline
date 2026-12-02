@@ -1,64 +1,43 @@
 # palindrome_disorder_pipeline
 
-Per-residue pLDDT (AlphaFold confidence) comparison across an aligned transposase
-family, mapped onto a reference sequence's numbering. Used to find windows of
-the loop region where disorder/order correlates with target-site preference
+Compares palindrome-targeting (PT) and non-palindrome-targeting (NPT) IS3 transposases using their AlphaFold3 models.
 
-Self-contained: everything the script needs except the AlphaFold model outputs
-lives under this folder.
+## Run
 
-## Layout
-
-```
-palindrome_disorder_pipeline/
-├── plddt_disorder.py          # the script (see --help / module docstring for full I/O spec)
-├── inputs/
-│   ├── alignments/             # aligned FASTA per family
-│   └── enrichment/              # optional tab-separated enrichment values per family
-├── outputs/
-│   └── plddt_graphs/            # generated PNGs: plddt_{family}_region_{start}_{end}.png,
-│                                  dendrogram_{family}_region_{start}_{end}.png
-├── linker_composition/        # linker-window identity + aa composition — see its own README
-└── tpase_tmscore_clustering/   # separate analysis, same paper — see its own README
+```bash
+conda env create -f environment.yml
+conda activate palindrome_disorder
+./run_analysis.sh
 ```
 
-`tpase_tmscore_clustering/` is a distinct, self-contained sub-analysis (whole-family
-structural similarity clustering from Foldseek TM-scores) kept in this project
-because it belongs to the same paper, not because it shares code or inputs with
-the pLDDT-disorder analysis above. See `tpase_tmscore_clustering/README.md`.
+Every step is deterministic. The AF-domain-annotation step clones github.com/oliverW27/AF-domain-annotation (commit 6d9944e), so it needs internet access.
 
-## External dependency
+## Inputs
 
-AlphaFold3 model folders are NOT copied into this project (too large). The
-script reads them from `--af-dir` (default `~/Downloads`), expecting one
-subfolder per element named `fold_{element_id_lowercase}_monomer` containing
-`*_model_N.cif` and `*_summary_confidences_N.json` files. This is the only
-thing outside this folder the pipeline needs.
+| Path | Contents |
+|---|---|
+| `inputs/IS3_tpases.fasta` | 19 IS3 transposases; headers `>NAME PT` or `>NAME NPT` |
+| `inputs/IS30_outgroup.fasta` | IS30 transposase, used to root the tree |
+| `inputs/interproscan.tsv` | InterProScan annotations of the 19 transposases |
+| `inputs/linker_coordinates.tsv` | Linker start/end (residue numbers) of the 11 PT transposases |
+| `inputs/af3/NAME/` | AF3 top-ranked model: `model_0.cif`, `summary_confidences_0.json`, `full_data_0.json` (PAE), `unpaired_msa.a3m` |
 
-## Input formats
+## Scripts and outputs
 
-- **Alignment FASTA**: standard aligned FASTA, headers like
-  `>{ELEMENT_ID}_transposase length={N}aa`. One header must match `--reference`
-  exactly.
-- **Enrichment file** (optional): plain text, tab-separated
-  `{element_id}<TAB>{value}` per line, `#` comments allowed. Matched
-  case-insensitively against alignment IDs.
+| Script | What it does | Output |
+|---|---|---|
+| `scripts/align.py` | MAFFT `--auto` alignment of the 19 transposases, and of the 19 + IS30 | `outputs/alignment/` |
+| `scripts/tree.py` | IQ-TREE ML tree (ModelFinder, 1000 UFBoot, seed 12345), rooted on IS30 | `outputs/tree/` (IQ-TREE files, `IS3_IS30_tree.png`) |
+| `scripts/neff_ptm.py` | pTM, and MSA depth as NEFFy Neff (80% identity) / sqrt(length); PT vs NPT Mann–Whitney U | `outputs/neff_ptm.tsv` |
+| `scripts/plddt.py` | pLDDT along the alignment, PT vs NPT; columns with Mann–Whitney U BH-FDR < 0.05 shaded | `outputs/plddt/plddt_whole.png`, `plddt_cols_89_150.png` |
+| `scripts/afragmenter_sweep.py` | AFragmenter domain count at PAE thresholds 0–30; mean count and collapse threshold per element; PT vs NPT medians and Mann–Whitney U | `outputs/afragmenter.tsv` |
+| `scripts/linker.py` | Cuts the PT linkers, aligns them with MAFFT L-INS-i, pairwise % identity | `outputs/linker/linker_msa.tsv`, `linker_identity.tsv` |
+| `scripts/af3_domains.sh` | AF-domain-annotation PAE and pLDDT graphs with InterProScan domains, then `domain_plddt.py`: mean pLDDT inside domains vs whole protein (paired Wilcoxon; PT vs NPT Mann–Whitney U) | `outputs/af3_domains/`, `outputs/domain_plddt.tsv` |
 
-## Running for a family
+`scripts/common.py` holds shared paths and readers. `run_analysis.sh` runs everything in the order above.
 
-```
-python plddt_disorder.py \
-    --family IS481 \
-    --alignment inputs/alignments/selected_IS481_tpases_aligned.fasta \
-    --reference IS481_transposase \
-    --enrichment inputs/enrichment/IS481_enrichment.txt \
-    --region 125 175
-```
+## Notes
 
-To run a different family, add its alignment FASTA under `inputs/alignments/`
-(and enrichment file under `inputs/enrichment/` if you have one) and repeat
-with `--family`, `--alignment`, `--reference` changed accordingly.
-`--region` can be passed multiple times to plot several windows in one run.
-`--enrichment` may be omitted entirely.
-
-Full flag reference: `python plddt_disorder.py --help`.
+- pLDDT gap columns take the mean of the flanking residues (not within 10 residues of either end), so those values are gap-filled, not real residues.
+- Alignment columns 89–150 are IS1351 residues 30–70.
+- A collapse threshold of 30 means the element never collapsed to one domain within the sweep.

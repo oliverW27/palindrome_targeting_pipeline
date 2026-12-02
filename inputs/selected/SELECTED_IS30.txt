@@ -1,7 +1,0 @@
-# Sequences in selected_IS30_tpases_aligned.fasta
-ISAs2_transposase
-IS30_transposase
-IS1630_transposase
-ISErh2_transposase
-ISSpn8_transposase
-ISSag3_transposase
