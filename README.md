@@ -41,3 +41,13 @@ Every step is deterministic. The AF-domain-annotation step clones github.com/oli
 - pLDDT gap columns take the mean of the flanking residues (not within 10 residues of either end), so those values are gap-filled, not real residues.
 - Alignment columns 89–150 are IS1351 residues 30–70.
 - A collapse threshold of 30 means the element never collapsed to one domain within the sweep.
+
+## AlphaFold 3 models
+
+The element structures in `input/af3/` were predicted with AlphaFold 3 on
+the AlphaFold Server and are used under the AlphaFold Server Output Terms
+of Use (`input/cif/AF3_terms_of_use.md`). Please cite:
+
+> Abramson J, Adler J, Dunger J, et al. (2024) Accurate structure
+> prediction of biomolecular interactions with AlphaFold 3. *Nature*
+> 630:493–500. https://doi.org/10.1038/s41586-024-07487-w
