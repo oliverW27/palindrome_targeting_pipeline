@@ -46,7 +46,7 @@ Every step is deterministic. The AF-domain-annotation step clones github.com/oli
 
 The element structures in `input/af3/` were predicted with AlphaFold 3 on
 the AlphaFold Server and are used under the AlphaFold Server Output Terms
-of Use (`input/cif/AF3_terms_of_use.md`). Please cite:
+of Use (`inputs/af3/terms_of_use.md`). Please cite:
 
 > Abramson J, Adler J, Dunger J, et al. (2024) Accurate structure
 > prediction of biomolecular interactions with AlphaFold 3. *Nature*
